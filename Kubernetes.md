@@ -1,3 +1,3 @@
-[https://cloud.google.com/kubernetes-engine/kubernetes-comic/]("What is Kubernetes?" Comic )
+["What is Kubernetes?" Comic ](https://cloud.google.com/kubernetes-engine/kubernetes-comic/)
 
 A Kubernetes cluster is a logical grouping of compute instances that run your containers (i.e. [Docker Containers](https://en.wikipedia.org/wiki/Docker_(software))). A cluster consists of the _control plane_ (the instances that control how, when, and where your containers run), and the _data plane_ (the instances where your containers run). You must define a cluster before you can run containers or services with Kubernetes.
